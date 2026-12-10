@@ -26,6 +26,6 @@ Walk through the algorithm step by step.
 - Space complexity
 - Why these complexities occur
 
-**8. My Understanding**
+**7. My Understanding**
 
 What I learned, mistakes I encountered, and important observations.
