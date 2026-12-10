@@ -5,6 +5,7 @@
 - LeetCode link
 - Difficulty
 - Topic
+
 **2. Problem Understanding**
 
 Explain the problem in my own words.
