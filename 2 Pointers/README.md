@@ -1,8 +1,10 @@
 # Two Pointers
 
-Two Pointers is a technique in which we use two variables (pointers) to keep track of two positions in a data structure.
+Two Pointers is a technique in which we use two variables (pointers) to keep track of two positions in a data structure[array/linked list].
 
 Instead of repeatedly checking elements using nested loops, we strategically move two positions to solve a problem more efficiently.
+
+2 pointer is applicable only if we need to find a number as it can be sorted or we need to find through index but its given that its already an sorted array
 
 ### How many types of Two Pointers are there?
 
