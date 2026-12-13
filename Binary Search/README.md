@@ -44,6 +44,15 @@ Let's understand the three most important variables.
 
 > **Tip:** Compute the midpoint as `mid = low + (high - low) / 2` instead of `(low + high) / 2` to avoid integer overflow in languages with fixed-width integers.
 
+> 
+- **Initial Setup -:** Two pointers are used to track the search boundaries. low is set to the first index of the array, and high is set to the last index. The current search space is defined as everything between these two pointers.
+ 
+- **Find the Middle -:** The algorithm calculates the middle index (mid) of the current range: mid = low + (high - low) / 2.
+- **Comparison -:** The value at the **mid index is compared to the target**:
+  - **If they are equal:** The target has been found at the mid index 
+  - **If the target is smaller:** Because the array is sorted, the target must reside in the left half. Therefore, the search range is narrowed by moving the high pointer to mid - 1 
+  - **If the target is larger:** The target must be in the right half. The low pointer is moved to mid + 1.
+- **Repeat -:** This process continues, narrowing the search space in each step, until either the target is located or the low pointer exceeds the high pointer, indicating that the target is not present in the array
 
 # Binary Search: Iterative vs. Recursive
 
